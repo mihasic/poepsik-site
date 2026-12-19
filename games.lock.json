@@ -13,5 +13,9 @@
   "poepsik-stars": {
     "commit": "659aa21378f3ddf3f5481746bd6ad8b5df19fe0e",
     "sha256": "e5ec126f1794d8899dd034546d5226e934d42efeaebf0b825ef4545541d82057"
+  },
+  "hard-parkour": {
+    "commit": "8f87f0c4486c4d3aa96f335d3a81f67e3fd5935c",
+    "sha256": "50d673b25b90256eb3727f34a08fe790f11b7ff2eb314283853e56358d528623"
   }
 }

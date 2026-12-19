@@ -57,12 +57,16 @@ class TestReceiver(unittest.TestCase):
         import time
         from unittest.mock import patch
         from receiver import authorized
-        with patch.dict(os.environ, HOOK_DEROB='one', HOOK_POEPSIK_STARS='two'):
+        with patch.dict(os.environ, HOOK_DEROB='one', HOOK_POEPSIK_STARS='two', HOOK_HARD_PARKOUR='three'):
             def sign(game, stamp):
                 return hmac.digest(b'one', f'{game}:{stamp}'.encode(), 'sha256').hex()
             now = str(int(time.time()))
             self.assertTrue(authorized('derob', now, sign('derob', now)))
             self.assertFalse(authorized('poepsik-stars', now, sign('poepsik-stars', now)))
+            self.assertFalse(authorized('hard-parkour', now, sign('hard-parkour', now)))
+            parkour = hmac.digest(b'three', f'hard-parkour:{now}'.encode(), 'sha256').hex()
+            self.assertTrue(authorized('hard-parkour', now, parkour))
+            self.assertFalse(authorized('derob', now, parkour))
             self.assertFalse(authorized('derob', '1', sign('derob', '1')))
             self.assertFalse(authorized('neon-slalom', now, ''))
 

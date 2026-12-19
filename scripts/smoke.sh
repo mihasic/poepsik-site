@@ -5,7 +5,7 @@ container=$(docker run -d -p 127.0.0.1::8080 "$image")
 trap 'docker rm -f "$container" >/dev/null' EXIT
 url=http://$(docker port "$container" 8080/tcp | head -1)
 curl --retry 5 --retry-all-errors -fsS "$url/" >/dev/null
-for path in / /games/{derob,poepsik-stars,neon-slalom}/ /poepsik-mascot.png /missing /.git/config; do
+for path in / /games/{derob,poepsik-stars,hard-parkour,neon-slalom}/ /poepsik-mascot.png /missing /.git/config; do
   headers=$(curl -sSI -H 'Origin: https://example.org' "$url$path")
   case "$path" in
     /missing|/.git/config) status=404 ;;
@@ -22,7 +22,7 @@ for path in / /games/{derob,poepsik-stars,neon-slalom}/ /poepsik-mascot.png /mis
   fi
 done
 [[ $(curl -s -X OPTIONS -o /dev/null -w '%{http_code}' "$url/") == 405 ]]
-for game in derob poepsik-stars; do
+for game in derob poepsik-stars hard-parkour; do
   curl -fsS "$url/versions/$game.json" | grep -q sha256
   [[ $(curl -s -X POST -o /dev/null -w '%{http_code}' "$url/hooks/$game") == 403 ]]
 done

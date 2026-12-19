@@ -1,7 +1,7 @@
 # Poepsik Arcade
 
 [Play the arcade](https://poepsik.fly.dev/). Nginx serves the site and Neon Slalom.
-Derob and Poepsik Stars publish independently from their own public GitHub repos.
+Derob, Poepsik Stars and Highline (hard-parkour) publish independently from their own public GitHub repos.
 
 ## Push releases
 
@@ -26,11 +26,11 @@ Derob and Poepsik Stars publish independently from their own public GitHub repos
 
 ## Operations
 
-Keep HOOK_DEROB and HOOK_POEPSIK_STARS in Fly secrets. Match each to the
+Keep HOOK_DEROB, HOOK_POEPSIK_STARS and HOOK_HARD_PARKOUR in Fly secrets. Match each to the
 corresponding GitHub Actions ARCADE_HOOK_KEY. Use independent random 32-byte
 hex strings. Rotate both ends together. Local containers without keys reject hooks.
 
-Run `uv run --no-project python scripts/pin.py derob` (or poepsik-stars) to
+Run `uv run --no-project python scripts/pin.py derob` (or poepsik-stars or hard-parkour) to
 verify and update the next image baseline. Review and commit games.lock.json.
 To roll back, restore a known good commit and sha256 there and set "pinned"
 to true for that game, then redeploy. Remove the flag to follow releases again.
@@ -44,4 +44,4 @@ Run `uv run --no-project python -B -m unittest discover -s scripts` and
 For Neon Slalom only, run `node scripts/update-neon-slalom.mjs`, review and
 commit the static files and lock entry, then deploy the harness manually.
 
-Check the active versions at [/versions/derob.json](https://poepsik.fly.dev/versions/derob.json) and [/versions/poepsik-stars.json](https://poepsik.fly.dev/versions/poepsik-stars.json).
+Check the active versions at [/versions/derob.json](https://poepsik.fly.dev/versions/derob.json), [/versions/hard-parkour.json](https://poepsik.fly.dev/versions/hard-parkour.json) and [/versions/poepsik-stars.json](https://poepsik.fly.dev/versions/poepsik-stars.json).
