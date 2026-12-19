@@ -1,5 +1,5 @@
 app = 'poepsik'
-primary_region = 'ams'
+primary_region = 'fra'
 
 [build]
 
