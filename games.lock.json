@@ -1,10 +1,10 @@
 {
   "derob": {
-    "commit": "9b1ebff8e48d8f2dfee88b740c21c8dc88e13da6",
-    "shortCommit": "9b1ebff",
+    "commit": "c4be69e5eebd33fce77138c1e4fa05b70c07b150",
+    "shortCommit": "c4be69e",
     "dirty": false,
-    "subject": "Reduce distant vehicle detail and adapt rendering quality on iPad",
-    "updatedAt": "2026-12-19T14:49:25.092Z"
+    "subject": "Build and publish a commit-addressed arcade release on main",
+    "updatedAt": "2026-12-19T15:04:37.166Z"
   },
   "neon-slalom": {
     "commit": "d2002e65cb9355df8012dd9bcd50a64267525650",
@@ -14,10 +14,10 @@
     "updatedAt": "2026-12-19T12:15:52.621Z"
   },
   "poepsik-stars": {
-    "commit": "7d2e876cab730743218ba10e6e04c7241f068a8c",
-    "shortCommit": "7d2e876",
+    "commit": "d956595c7de66ac953129f4f96bfa1817228dbaa",
+    "shortCommit": "d956595",
     "dirty": false,
-    "subject": "Keep trophy totals at or above zero and show actual losses",
-    "updatedAt": "2026-12-19T14:43:39.632Z"
+    "subject": "Reward win streaks and animate streak changes on the Poepsik results screen",
+    "updatedAt": "2026-12-19T15:04:36.163Z"
   }
 }
