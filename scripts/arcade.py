@@ -10,7 +10,7 @@ from urllib.request import urlopen
 
 GAMES = ('derob', 'poepsik-stars', 'hard-parkour')
 LIMIT = 64 * 1024**2
-EXTENSIONS = set('js css glb hdr txt jpg jpeg png webp import wasm webmanifest woff woff2 mp3 ogg'.split())
+EXTENSIONS = set('js css glb hdr txt jpg jpeg png webp svg import wasm webmanifest woff woff2 mp3 ogg'.split())
 
 
 def require(condition):
