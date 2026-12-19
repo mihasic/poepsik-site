@@ -1,10 +1,10 @@
 {
   "derob": {
-    "commit": "934492b4ad6cb180eb25d954417533f1f1f3f8ce",
-    "shortCommit": "934492b",
+    "commit": "1b08f7668cebb2da855cee156c0ea2b6343252c1",
+    "shortCommit": "1b08f76",
     "dirty": false,
-    "subject": "Add mobile fullscreen toggle and iOS web app manifest",
-    "updatedAt": "2026-12-19T13:15:34.545Z"
+    "subject": "Prioritize vehicle entry over petting cats and shorten interaction prompts",
+    "updatedAt": "2026-12-19T13:22:56.860Z"
   },
   "neon-slalom": {
     "commit": "d2002e65cb9355df8012dd9bcd50a64267525650",
