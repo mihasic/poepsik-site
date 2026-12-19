@@ -14,10 +14,10 @@
     "updatedAt": "2026-12-19T12:15:52.621Z"
   },
   "poepsik-stars": {
-    "commit": "b3d814ed7b0121832130685cb2afac2ac500a4db",
-    "shortCommit": "b3d814e",
+    "commit": "e0add51f9d271f714802dfca06e4290708a49b5a",
+    "shortCommit": "e0add51",
     "dirty": false,
-    "subject": "Halve movement and projectile speeds, add 1v1 and triple KO banners and credit FunnyWorld",
-    "updatedAt": "2026-12-19T13:52:59.431Z"
+    "subject": "Stack sausage damage bonuses, speed up fighters and improve bot aim and dodging",
+    "updatedAt": "2026-12-19T14:05:25.927Z"
   }
 }
