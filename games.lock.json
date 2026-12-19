@@ -14,10 +14,10 @@
     "updatedAt": "2026-12-19T12:15:52.621Z"
   },
   "poepsik-stars": {
-    "commit": "d585265358e901769c4aca15fe42f5c59925705d",
-    "shortCommit": "d585265",
+    "commit": "4c6aa0f61861feaa0ff83951b97d038ac89a3026",
+    "shortCommit": "4c6aa0f",
     "dirty": false,
-    "subject": "Add mobile fullscreen toggle and iOS web app manifest",
-    "updatedAt": "2026-12-19T13:15:32.963Z"
+    "subject": "Give fighters 10 HP and add sausage boosts, range bonuses and automatic super shots",
+    "updatedAt": "2026-12-19T13:37:22.806Z"
   }
 }
