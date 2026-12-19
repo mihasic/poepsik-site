@@ -91,8 +91,11 @@ class TestReceiver(unittest.TestCase):
         import receiver
         commit = 'a' * 40
         release = dict(target_commitish=commit, draft=False, prerelease=False,
+                       id=2, published_at='2026-12-19T15:10:57Z',
                        tag_name='arcade-' + commit,
                        assets=[dict(name='game.zip', state='uploaded', digest='sha256:' + 'b' * 64)])
-        response = io.BytesIO(json.dumps([release]).encode())
+        old = dict(release, id=1, published_at='2026-12-19T15:03:36Z',
+                   target_commitish='c' * 40, tag_name='arcade-' + 'c' * 40)
+        response = io.BytesIO(json.dumps([old, release]).encode())
         with patch.object(receiver, 'urlopen', return_value=response):
             self.assertEqual(receiver.latest('derob'), dict(commit=commit, sha256='b' * 64))

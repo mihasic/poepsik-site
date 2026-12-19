@@ -19,8 +19,10 @@ baseline = json.loads(Path('games.lock.json').read_text())
 
 
 def latest(game):
-    with urlopen(f'https://api.github.com/repos/mihasic/{game}/releases?per_page=20', timeout=12) as res:
-        releases = json.loads(res.read(2**20))
+    with urlopen(f'https://api.github.com/repos/mihasic/{game}/releases?per_page=100', timeout=12) as res:
+        releases = json.loads(res.read(4 * 2**20))
+    # GitHub's listing may follow commit chronology instead of publication order.
+    releases.sort(key=lambda r: (r['published_at'] or '', r['id']), reverse=True)
     for release in releases:
         commit = release['target_commitish']
         if release['draft'] or release['prerelease'] or release['tag_name'] != 'arcade-' + commit:

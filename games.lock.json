@@ -1,7 +1,7 @@
 {
   "derob": {
-    "commit": "3ca8588265336bb1f897ebdf9f3bfb2459a52828",
-    "sha256": "089b7e8e8fefb5832d2ebfcbef339535097870571a6a84f9b786662d8e408b5c"
+    "commit": "97fe7b3455a1c82a869215781a57cc2e55f8bc57",
+    "sha256": "9c009452502f791fdb0379f51f3e96761abdf9c7c8822ab90fa24b1e555d9de0"
   },
   "neon-slalom": {
     "commit": "d2002e65cb9355df8012dd9bcd50a64267525650",
@@ -11,7 +11,7 @@
     "updatedAt": "2026-12-19T12:15:52.621Z"
   },
   "poepsik-stars": {
-    "commit": "d956595c7de66ac953129f4f96bfa1817228dbaa",
-    "sha256": "e320ad6618e06195897e41aa680a62721b155d30a80f746f863e9562d14dde77"
+    "commit": "659aa21378f3ddf3f5481746bd6ad8b5df19fe0e",
+    "sha256": "e5ec126f1794d8899dd034546d5226e934d42efeaebf0b825ef4545541d82057"
   }
 }
