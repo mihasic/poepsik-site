@@ -14,10 +14,10 @@
     "updatedAt": "2026-12-19T12:15:52.621Z"
   },
   "poepsik-stars": {
-    "commit": "e0add51f9d271f714802dfca06e4290708a49b5a",
-    "shortCommit": "e0add51",
+    "commit": "f03b832845485b21a0e49d4149e75af152687b7d",
+    "shortCommit": "f03b832",
     "dirty": false,
-    "subject": "Stack sausage damage bonuses, speed up fighters and improve bot aim and dodging",
-    "updatedAt": "2026-12-19T14:05:25.927Z"
+    "subject": "Add Worstjesjacht and trophies, balance Solo bots and resize fighters and sausages",
+    "updatedAt": "2026-12-19T14:34:25.721Z"
   }
 }
