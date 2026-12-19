@@ -14,10 +14,10 @@
     "updatedAt": "2026-12-19T12:15:52.621Z"
   },
   "poepsik-stars": {
-    "commit": "4c6aa0f61861feaa0ff83951b97d038ac89a3026",
-    "shortCommit": "4c6aa0f",
+    "commit": "b3d814ed7b0121832130685cb2afac2ac500a4db",
+    "shortCommit": "b3d814e",
     "dirty": false,
-    "subject": "Give fighters 10 HP and add sausage boosts, range bonuses and automatic super shots",
-    "updatedAt": "2026-12-19T13:37:22.806Z"
+    "subject": "Halve movement and projectile speeds, add 1v1 and triple KO banners and credit FunnyWorld",
+    "updatedAt": "2026-12-19T13:52:59.431Z"
   }
 }
