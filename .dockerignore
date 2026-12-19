@@ -2,3 +2,10 @@
 !public/
 !public/**
 !nginx.conf
+public/games/derob
+public/games/poepsik-stars
+!games.lock.json
+!scripts/arcade.py
+!scripts/receiver.py
+!scripts/bootstrap.py
+!scripts/start.sh

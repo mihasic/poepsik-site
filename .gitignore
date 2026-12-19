@@ -5,3 +5,7 @@
 *.key
 id_rsa*
 node_modules/
+
+__pycache__/
+/public/games/derob/
+/public/games/poepsik-stars/

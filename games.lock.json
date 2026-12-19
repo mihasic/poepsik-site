@@ -1,10 +1,7 @@
 {
   "derob": {
-    "commit": "c4be69e5eebd33fce77138c1e4fa05b70c07b150",
-    "shortCommit": "c4be69e",
-    "dirty": false,
-    "subject": "Build and publish a commit-addressed arcade release on main",
-    "updatedAt": "2026-12-19T15:04:37.166Z"
+    "commit": "3ca8588265336bb1f897ebdf9f3bfb2459a52828",
+    "sha256": "089b7e8e8fefb5832d2ebfcbef339535097870571a6a84f9b786662d8e408b5c"
   },
   "neon-slalom": {
     "commit": "d2002e65cb9355df8012dd9bcd50a64267525650",
@@ -15,9 +12,6 @@
   },
   "poepsik-stars": {
     "commit": "d956595c7de66ac953129f4f96bfa1817228dbaa",
-    "shortCommit": "d956595",
-    "dirty": false,
-    "subject": "Reward win streaks and animate streak changes on the Poepsik results screen",
-    "updatedAt": "2026-12-19T15:04:36.163Z"
+    "sha256": "e320ad6618e06195897e41aa680a62721b155d30a80f746f863e9562d14dde77"
   }
 }

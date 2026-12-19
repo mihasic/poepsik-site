@@ -1,32 +1,47 @@
-# Poepsik Arcade (`poepsik.fly.dev`)
+# Poepsik Arcade
 
-A non-commercial static website hosting browser games made for fun with kids.
+[Play the arcade](https://poepsik.fly.dev/). Nginx serves the site and Neon Slalom.
+Derob and Poepsik Stars publish independently from their own public GitHub repos.
 
-## Included Games
+## Push releases
 
-- **Poepsik Stars** (`/games/poepsik-stars/`) — from `mihasic/poepsik-stars`
-- **Derob Driving Empire** (`/games/derob/`) — from `mihasic/derob`
-- **Neon Slalom** (`/games/neon-slalom/`) — from `mihasic/neon-slalom`
+1. A main push runs each game's .github/workflows/arcade.yml. A read-only job
+   builds and tests the game. A fresh runner publishes game.zip at arcade-<commit>
+   using its own repository's temporary contents-write GITHUB_TOKEN.
+2. A separate job signs the game name and timestamp with ARCADE_HOOK_KEY and
+   posts to /hooks/<game>. Each repo has a different key. Neither has a site
+   token or Fly credentials. GitHub contents-write is repository-wide inside
+   the publishing repo. Only the receiver controls the site destination.
+3. The receiver checks the signature and resolves the latest published matching
+   release from the fixed repository over HTTPS. It ignores request bodies.
+   It verifies GitHub's SHA-256, bounds the download and extracted sizes, rejects
+   links, unsafe paths and unsupported files, and checks the relative entry script.
+   A symlink swap activates the staged tree without restarting Nginx.
+4. A single Fly machine serves all games. Each start serves the verified image
+   baseline immediately and checks releases once in the background. No timer
+   runs. A failed refresh leaves the existing tree active. GitHub API rate limits
+   or outages on cold start can leave the baseline active until another push,
+   a successful notification retry, or restart. Multi-machine hosting would
+   require fan-out. Re-run the notify job to retry a delivery.
 
-## Updating & Releasing Games
+## Operations
 
-Each game has a dedicated updater script in `scripts/` that clones/pulls its repository **next to this repo** (`../<game>`), knows that game's build internals, skips unnecessary installs/builds when outputs or `games.lock.json` are already current, and syncs static files into `public/games/`:
+Keep HOOK_DEROB and HOOK_POEPSIK_STARS in Fly secrets. Match each to the
+corresponding GitHub Actions ARCADE_HOOK_KEY. Use independent random 32-byte
+hex strings. Rotate both ends together. Local containers without keys reject hooks.
 
-```bash
-# Update a single game (or all games if omitted)
-node scripts/update-games.mjs poepsik-stars
-node scripts/update-games.mjs derob
-node scripts/update-games.mjs neon-slalom
-node scripts/update-games.mjs
+Run `uv run --no-project python scripts/pin.py derob` (or poepsik-stars) to
+verify and update the next image baseline. Review and commit games.lock.json.
+To roll back, restore a known good commit and sha256 there and set "pinned"
+to true for that game, then redeploy. Remove the flag to follow releases again.
+Keep baseline release assets available for image rebuilds. Release digests
+provide integrity, not protection against a compromised publishing repository.
+Games share one browser origin and storage. Only publish trusted game code.
 
-# Or run an individual game script directly
-./scripts/update-poepsik-stars.mjs
-./scripts/update-derob.mjs
-./scripts/update-neon-slalom.mjs
+Run `uv run --no-project python -B -m unittest discover -s scripts` and
+`bash scripts/smoke.sh`. Deploy harness changes using
+`flyctl deploy --app poepsik --remote-only --ha=false`.
+For Neon Slalom only, run `node scripts/update-neon-slalom.mjs`, review and
+commit the static files and lock entry, then deploy the harness manually.
 
-# Update, commit, push to GitHub, and deploy to Fly.io in one command
-node scripts/release.mjs poepsik-stars
-node scripts/release.mjs
-```
-
-Supported flags: `--force` (rebuild even if commit matches `games.lock.json`), `--no-pull` (use local sibling checkout without `git pull`), `--skip-tests` (skip `poepsik-stars` unit tests), `--no-push`, `--no-deploy`.
+Check the active versions at [/versions/derob.json](https://poepsik.fly.dev/versions/derob.json) and [/versions/poepsik-stars.json](https://poepsik.fly.dev/versions/poepsik-stars.json).
