@@ -1,0 +1,23 @@
+{
+  "derob": {
+    "commit": "2f835b6931d65f37af4d2f154c4e6504511443e6",
+    "shortCommit": "2f835b6",
+    "dirty": false,
+    "subject": "Add latest updates",
+    "updatedAt": "2026-12-19T11:45:17.995Z"
+  },
+  "neon-slalom": {
+    "commit": "e7f324f07af40319f47bb5efc6171bbe2dcd91f4",
+    "shortCommit": "e7f324f",
+    "dirty": false,
+    "subject": "Document unified memory and observed Qwen4 generation rates",
+    "updatedAt": "2026-12-19T11:45:18.514Z"
+  },
+  "poepsik-stars": {
+    "commit": "af3cad3570e5c320f55e2c68b8e9b5431483f4da",
+    "shortCommit": "af3cad3",
+    "dirty": false,
+    "subject": "Add start menu with Control and Team KO modes and post-match navigation",
+    "updatedAt": "2026-12-19T11:45:17.481Z"
+  }
+}
