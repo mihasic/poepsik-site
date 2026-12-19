@@ -14,10 +14,10 @@
     "updatedAt": "2026-12-19T12:15:52.621Z"
   },
   "poepsik-stars": {
-    "commit": "f03b832845485b21a0e49d4149e75af152687b7d",
-    "shortCommit": "f03b832",
+    "commit": "7d2e876cab730743218ba10e6e04c7241f068a8c",
+    "shortCommit": "7d2e876",
     "dirty": false,
-    "subject": "Add Worstjesjacht and trophies, balance Solo bots and resize fighters and sausages",
-    "updatedAt": "2026-12-19T14:34:25.721Z"
+    "subject": "Keep trophy totals at or above zero and show actual losses",
+    "updatedAt": "2026-12-19T14:43:39.632Z"
   }
 }
