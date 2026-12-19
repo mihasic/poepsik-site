@@ -1,10 +1,10 @@
 {
   "derob": {
-    "commit": "1b08f7668cebb2da855cee156c0ea2b6343252c1",
-    "shortCommit": "1b08f76",
+    "commit": "9b1ebff8e48d8f2dfee88b740c21c8dc88e13da6",
+    "shortCommit": "9b1ebff",
     "dirty": false,
-    "subject": "Prioritize vehicle entry over petting cats and shorten interaction prompts",
-    "updatedAt": "2026-12-19T13:22:56.860Z"
+    "subject": "Reduce distant vehicle detail and adapt rendering quality on iPad",
+    "updatedAt": "2026-12-19T14:49:25.092Z"
   },
   "neon-slalom": {
     "commit": "d2002e65cb9355df8012dd9bcd50a64267525650",
