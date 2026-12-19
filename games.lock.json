@@ -1,23 +1,23 @@
 {
   "derob": {
-    "commit": "466be59456f7f4df881fcc15b626b1e08f54895f",
-    "shortCommit": "466be59",
+    "commit": "2cef7b12f6f2fb9dccf80f3606405d423f367d52",
+    "shortCommit": "2cef7b1",
     "dirty": false,
-    "subject": "Streamline mobile HUD and resize touch controls for two-thumb driving",
-    "updatedAt": "2026-12-19T12:00:38.959Z"
+    "subject": "Add MIT License",
+    "updatedAt": "2026-12-19T12:15:52.125Z"
   },
   "neon-slalom": {
-    "commit": "e7f324f07af40319f47bb5efc6171bbe2dcd91f4",
-    "shortCommit": "e7f324f",
+    "commit": "d2002e65cb9355df8012dd9bcd50a64267525650",
+    "shortCommit": "d2002e6",
     "dirty": false,
-    "subject": "Document unified memory and observed Qwen4 generation rates",
-    "updatedAt": "2026-12-19T11:45:18.514Z"
+    "subject": "Add MIT License",
+    "updatedAt": "2026-12-19T12:15:52.621Z"
   },
   "poepsik-stars": {
-    "commit": "87f4c53760f5263604eb28666166e9246fc5d624",
-    "shortCommit": "87f4c53",
+    "commit": "143f959ae6caa1f8d83f4dd20f714ace0262253b",
+    "shortCommit": "143f959",
     "dirty": false,
-    "subject": "Add ten-player Solo arena, match stats, ammo cap and mobile joysticks",
-    "updatedAt": "2026-12-19T12:03:34.881Z"
+    "subject": "Preview joystick aim, fire on release and auto-aim on tap or Space",
+    "updatedAt": "2026-12-19T12:15:51.616Z"
   }
 }
