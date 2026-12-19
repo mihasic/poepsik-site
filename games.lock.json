@@ -1,10 +1,10 @@
 {
   "derob": {
-    "commit": "2cef7b12f6f2fb9dccf80f3606405d423f367d52",
-    "shortCommit": "2cef7b1",
+    "commit": "934492b4ad6cb180eb25d954417533f1f1f3f8ce",
+    "shortCommit": "934492b",
     "dirty": false,
-    "subject": "Add MIT License",
-    "updatedAt": "2026-12-19T12:15:52.125Z"
+    "subject": "Add mobile fullscreen toggle and iOS web app manifest",
+    "updatedAt": "2026-12-19T13:15:34.545Z"
   },
   "neon-slalom": {
     "commit": "d2002e65cb9355df8012dd9bcd50a64267525650",
@@ -14,10 +14,10 @@
     "updatedAt": "2026-12-19T12:15:52.621Z"
   },
   "poepsik-stars": {
-    "commit": "143f959ae6caa1f8d83f4dd20f714ace0262253b",
-    "shortCommit": "143f959",
+    "commit": "d585265358e901769c4aca15fe42f5c59925705d",
+    "shortCommit": "d585265",
     "dirty": false,
-    "subject": "Preview joystick aim, fire on release and auto-aim on tap or Space",
-    "updatedAt": "2026-12-19T12:15:51.616Z"
+    "subject": "Add mobile fullscreen toggle and iOS web app manifest",
+    "updatedAt": "2026-12-19T13:15:32.963Z"
   }
 }

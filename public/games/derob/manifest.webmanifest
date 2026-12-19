@@ -1,0 +1,11 @@
+{
+  "name": "HAVENDRIVE — Derob Driving Empire",
+  "short_name": "HAVENDRIVE",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "landscape",
+  "background_color": "#020617",
+  "theme_color": "#020617"
+}
