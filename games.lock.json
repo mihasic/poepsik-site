@@ -1,10 +1,10 @@
 {
   "derob": {
-    "commit": "2f835b6931d65f37af4d2f154c4e6504511443e6",
-    "shortCommit": "2f835b6",
+    "commit": "466be59456f7f4df881fcc15b626b1e08f54895f",
+    "shortCommit": "466be59",
     "dirty": false,
-    "subject": "Add latest updates",
-    "updatedAt": "2026-12-19T11:45:17.995Z"
+    "subject": "Streamline mobile HUD and resize touch controls for two-thumb driving",
+    "updatedAt": "2026-12-19T12:00:38.959Z"
   },
   "neon-slalom": {
     "commit": "e7f324f07af40319f47bb5efc6171bbe2dcd91f4",
@@ -14,10 +14,10 @@
     "updatedAt": "2026-12-19T11:45:18.514Z"
   },
   "poepsik-stars": {
-    "commit": "af3cad3570e5c320f55e2c68b8e9b5431483f4da",
-    "shortCommit": "af3cad3",
+    "commit": "87f4c53760f5263604eb28666166e9246fc5d624",
+    "shortCommit": "87f4c53",
     "dirty": false,
-    "subject": "Add start menu with Control and Team KO modes and post-match navigation",
-    "updatedAt": "2026-12-19T11:45:17.481Z"
+    "subject": "Add ten-player Solo arena, match stats, ammo cap and mobile joysticks",
+    "updatedAt": "2026-12-19T12:03:34.881Z"
   }
 }
