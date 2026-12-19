@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+<meta name="theme-color" content="#12002b">
+<title>Neon Slalom</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon192.png">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{height:100%;overflow:hidden;background:#12002b;font-family:"Press Start 2P","Courier New",monospace}
+  #c{display:block;width:100%;height:100%;touch-action:none}
+  .hud{position:fixed;left:0;right:0;pointer-events:none;color:#e6f7ff;text-align:center;
+       text-shadow:0 0 8px #00eaff,0 0 24px #00eaff}
+  #score{top:16px;font-size:20px;letter-spacing:2px}
+  #msg{top:50%;transform:translateY(-50%);font-size:15px;line-height:2}
+  #msg b{display:block;font-size:30px;color:#ff33ff;text-shadow:0 0 10px #ff33ff,0 0 30px #ff33ff;margin-bottom:14px}
+  #flash{position:fixed;inset:0;background:#ff2266;opacity:0;pointer-events:none;transition:opacity .4s}
+  @font-face{font-family:"Press Start 2P";font-style:normal;font-weight:400;
+    src:local("Press Start 2P");font-display:swap}
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div class="hud" id="score">0</div>
+<div class="hud" id="msg"><b>NEON SLALOM</b>ARROWS / TOUCH TO STEER<br>SPACE TO START</div>
+<div id="flash"></div>
+<script src="dist/game.js"></script>
+</body>
+</html>
