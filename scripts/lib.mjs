@@ -23,9 +23,6 @@ export function parseFlags(argv) {
   const flags = {
     force: argv.includes('--force'),
     noPull: argv.includes('--no-pull'),
-    noPush: argv.includes('--no-push'),
-    noDeploy: argv.includes('--no-deploy'),
-    skipTests: argv.includes('--skip-tests'),
   };
   const positional = argv.filter((a) => !a.startsWith('-'));
   return { flags, positional };
@@ -151,10 +148,4 @@ export function isAlreadySynced(gameName, repoInfo, destIndexFile, force) {
   if (!fs.existsSync(destIndexFile)) return false;
   const entry = readLock()[gameName];
   return Boolean(entry && entry.commit === repoInfo.commit && !entry.dirty);
-}
-
-export function replaceDir(srcDir, destDir) {
-  fs.rmSync(destDir, { recursive: true, force: true });
-  fs.mkdirSync(destDir, { recursive: true });
-  fs.cpSync(srcDir, destDir, { recursive: true });
 }

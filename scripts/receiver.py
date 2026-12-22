@@ -66,9 +66,10 @@ def secret(game):
 
 
 def authorized(game, stamp, signature):
-    if game not in GAMES or not secret(game) or not stamp.isascii() or not stamp.isdigit() or len(stamp) > 12:
+    key = secret(game)
+    if game not in GAMES or not key or not stamp.isascii() or not stamp.isdigit() or len(stamp) > 12:
         return False
-    expected = hmac.new(secret(game).encode(), f'{game}:{stamp}'.encode(), hashlib.sha256).hexdigest()
+    expected = hmac.new(key.encode(), f'{game}:{stamp}'.encode(), hashlib.sha256).hexdigest()
     return abs(time.time() - int(stamp)) < 180 and hmac.compare_digest(expected.encode(), signature.encode())
 
 
